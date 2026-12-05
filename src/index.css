@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Lavishly+Yours&family=Lobster&family=WindSong:wght@400;500&family=Yesteryear&display=swap");
+
+:root {
+  --font-title-fancy: "Lavishly Yours", cursive;
+  --font-title-logo: "WindSong", cursive;
+  --font-title-1: "Lobster", sans-serif;
+  --font-title-2: "Yesteryear", cursive;
+  --font-body: "Hanken Grotesk", sans-serif;
+
+  --bg-nav: #d9a6b2;
+  --color-nav: white;
+  --color-footer: #da70d6;
+  --color: #fff0f5;
+  --color-1: #ff69b4;
+  --color-2: #ffffff;
+  --color-3: #e141dc;
+  --color-4: #fff0f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+h1 {
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+.nav-top {
+  display: flex;
+  gap: 2rem;
+  justify-content: end;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--bg-nav);
+}
+
+.nav-link {
+  color: var(--color-nav);
+  text-decoration: none;
+  font-size: 1.5rem;
+}
+
+.nav-logo {
+  color: #f8e8ec;
+  font-family: var(--font-title-logo);
+  margin-right: auto;
+  font-weight: 600;
+  /* text-shadow: 1px 2px 0px rgba(255, 255, 255, 0.767); */
+
+  /* 3px 2px 25px #a66f7d; */
+}
+.active {
+  color: black;
+}
+
+.nav-link:hover {
+  color: #f8e8ec;
+}
+
+main {
+  padding: 0 1.5rem;
+}
+
+footer {
+  text-align: center;
+  color: var(--color-footer);
+}
+
+h1 {
+  font-family: var(--font-title-1);
+}
+
+/* .glitter-text {
+  background: linear-gradient(
+    45deg,
+    #fff0f5,
+    #ff69b4,
+    #ffffff,
+    #da70d6,
+    #fff0f5
+  );
+
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+
+  animation: glitter 4s ease 0s 3;
+}
+
+@keyframes glitter {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+} */
+
+h2 {
+  margin-top: 0.5rem;
+}
+
+h2,
+h3 {
+  margin-bottom: 0.2rem;
+}

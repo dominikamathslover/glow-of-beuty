@@ -1,0 +1,17 @@
+.btn-add {
+  background-color: var(--color-footer);
+  border: none;
+  padding: 0.2rem 3rem;
+  border-radius: 1rem;
+  color: white;
+  font-size: 1rem;
+  font-family: var(--font-title-1);
+}
+
+.product-description {
+  padding: 1rem;
+}
+
+.btn-add:hover {
+  background-color: var(--color-3);
+}
