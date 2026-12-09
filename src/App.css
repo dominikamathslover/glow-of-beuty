@@ -15,3 +15,74 @@
 .btn-add:hover {
   background-color: var(--color-3);
 }
+
+.cart-container {
+  background-color: var(--color-4);
+  border-radius: 1rem;
+  padding: 2em;
+  margin: 1rem auto;
+}
+
+.brand {
+  color: var(--color-3);
+  margin-right: 0.5rem;
+}
+
+.cart-items {
+  margin: 1.5rem 1.5rem;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-details {
+  font-size: small;
+}
+
+.btns-cart {
+  display: flex;
+  gap: 1em;
+}
+
+.btn-cart {
+  border: none;
+  background-color: transparent;
+  font-size: 1.4rem;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-cart:hover {
+  color: grey;
+}
+
+.icon {
+  margin: 0;
+  padding: 0;
+}
+.btn-cart-summary {
+  background-color: var(--color-black-5);
+  color: white;
+  font-size: 1.2em;
+  width: 30%;
+  padding: 0.5em 1em;
+  font-family: var(--font-title-1);
+  border-radius: 0.5em;
+}
+
+.btn-cart-summary:hover {
+  background-color: rgb(73, 72, 72);
+}
+
+.btns-summary-cart {
+  margin-top: 1em;
+}
+
+.total-items {
+  font-size: 0.6em;
+}
