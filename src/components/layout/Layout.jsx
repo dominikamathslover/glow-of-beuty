@@ -4,10 +4,10 @@ import Footer from "./Footer";
 
 export default function Layout() {
   return (
-    <>
+    <div className="layout-container">
       <Header />
       <Outlet />
       <Footer />
-    </>
+    </div>
   );
 }
