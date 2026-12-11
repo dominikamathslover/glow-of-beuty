@@ -4,17 +4,18 @@ import { CartContext } from "./CartContext";
 function cartReducer(state, action) {
   switch (action.type) {
     case "add": {
+      const quantity = action.quantity ?? 1;
       const exists = state.find((item) => item.id === action.product.id);
 
       if (exists) {
         return state.map((item) =>
           item.id === action.product.id
-            ? { ...item, quantity: item.quantity + 1 }
+            ? { ...item, quantity: item.quantity + quantity }
             : item,
         );
       }
 
-      return [...state, { ...action.product, quantity: 1 }];
+      return [...state, { ...action.product, quantity }];
     }
     case "decrease":
       return state.map((item) =>
