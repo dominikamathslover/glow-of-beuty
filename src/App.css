@@ -89,7 +89,7 @@
 
 .home-all {
   background:
-    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.226)), url("home.jpg");
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.226)), url("/home.jpg");
 
   background-position: center;
   background-size: cover;
