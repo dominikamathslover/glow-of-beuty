@@ -1,11 +1,12 @@
 import { CartContext } from "../context/CartContext.js";
-import { useContext, useMemo } from "react";
+import { useContext, useMemo, useState } from "react";
 import { TiDelete } from "react-icons/ti";
 import { TiPlusOutline } from "react-icons/ti";
 import { TiMinusOutline } from "react-icons/ti";
 
 export default function Cart() {
   const { cart, dispatch, totalItems } = useContext(CartContext);
+  const [ordered, setOrdered] = useState(false);
   const total = useMemo(
     () =>
       cart
@@ -14,9 +15,26 @@ export default function Cart() {
     [cart],
   );
 
+  function handleBuy() {
+    dispatch({ type: "clear" });
+    setOrdered(true);
+  }
+
   return (
     <main>
-      {cart.length === 0 ? (
+      {ordered ? (
+        <div className="purchase-success">
+          <h2>Thank you for your order!</h2>
+          <p>Your order has been placed successfully.</p>
+          <button
+            className="btn-cart-summary"
+            type="button"
+            onClick={() => setOrdered(false)}
+          >
+            Close
+          </button>
+        </div>
+      ) : cart.length === 0 ? (
         <div className="cart-container">
           <h1>Your cart is empty</h1>
         </div>
@@ -71,7 +89,11 @@ export default function Cart() {
             Total: {total} {cart[0].currency}
           </h2>
           <div className="btns-summary-cart">
-            <button className="btn-cart-summary" type="button">
+            <button
+              className="btn-cart-summary"
+              type="button"
+              onClick={handleBuy}
+            >
               Buy
             </button>
             <button
